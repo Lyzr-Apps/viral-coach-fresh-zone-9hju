@@ -1,0 +1,19 @@
+{
+  "agent_name": "Viral Copywriting Agent",
+  "agent_id": "6998aa9911c834a827fbb555",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "drafts": [
+      {
+        "viral_format": "string",
+        "hook_line": "string",
+        "body_copy": "string",
+        "cta": "string",
+        "engagement_notes": "string",
+        "variation_number": "number"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "agents": {
+    "trend_research_agent": {
+      "agent_id": "6998aa997b29284c7156aee1",
+      "name": "Trend Research Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "viral_copywriting_agent": {
+      "agent_id": "6998aa9911c834a827fbb555",
+      "name": "Viral Copywriting Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "content_generation_manager": {
+      "agent_id": "6998aaab6efcafc478c4366d",
+      "name": "Content Generation Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "6998aa997b29284c7156aee1",
+        "6998aa9911c834a827fbb555"
+      ]
+    },
+    "notion_publisher_agent": {
+      "agent_id": "6998aabe367af243ce716245",
+      "name": "Notion Publisher Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["NOTION_CREATE_NOTION_PAGE", "NOTION_ADD_PAGE_CONTENT", "NOTION_SEARCH_NOTION_PAGE"]
+    }
+  }
+}

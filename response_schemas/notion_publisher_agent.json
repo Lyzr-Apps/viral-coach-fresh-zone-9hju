@@ -1,0 +1,19 @@
+{
+  "agent_name": "Notion Publisher Agent",
+  "agent_id": "6998aabe367af243ce716245",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "success": "boolean",
+    "saved_drafts": [
+      {
+        "title": "string",
+        "notion_page_id": "string",
+        "content_type": "string",
+        "status": "string"
+      }
+    ],
+    "message": "string"
+  }
+}

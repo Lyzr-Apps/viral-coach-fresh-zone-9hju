@@ -1,0 +1,14 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "6998aa997b29284c7156aee1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "trending_topics": [{ "title": "string", "why_trending": "string" }],
+    "viral_hooks": ["string"],
+    "hashtags": ["string"],
+    "engagement_insights": "string",
+    "platform_tips": "string"
+  }
+}

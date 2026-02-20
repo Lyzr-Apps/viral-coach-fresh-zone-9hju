@@ -1,0 +1,36 @@
+{
+  "agent_name": "Notion Publisher Agent",
+  "agent_id": "6998aabe367af243ce716245",
+  "description": "Saves approved content drafts to the coach's Notion workspace, organizing by content type, date, and status",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "success": "boolean",
+      "saved_drafts": [
+        {
+          "title": "string",
+          "notion_page_id": "string",
+          "content_type": "string",
+          "status": "string"
+        }
+      ],
+      "message": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "success": false,
+      "saved_drafts": [
+        {
+          "title": "sample string",
+          "notion_page_id": "sample string",
+          "content_type": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "message": "sample string"
+    }
+  }
+}

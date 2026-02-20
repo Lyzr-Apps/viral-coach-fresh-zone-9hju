@@ -1,0 +1,50 @@
+{
+  "agent_name": "Content Generation Manager",
+  "agent_id": "6998aaab6efcafc478c4366d",
+  "description": "Coordinates research and copywriting sub-agents, aggregates trending insights with drafted viral copy into a complete content package for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "trend_summary": {
+        "insights": "string",
+        "hashtags": [
+          "string"
+        ],
+        "platform_tips": "string"
+      },
+      "drafts": [
+        {
+          "viral_format": "string",
+          "hook_line": "string",
+          "body_copy": "string",
+          "cta": "string",
+          "engagement_notes": "string",
+          "variation_number": "number"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "trend_summary": {
+        "insights": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "platform_tips": "sample string"
+      },
+      "drafts": [
+        {
+          "viral_format": "sample string",
+          "hook_line": "sample string",
+          "body_copy": "sample string",
+          "cta": "sample string",
+          "engagement_notes": "sample string",
+          "variation_number": 0
+        }
+      ]
+    }
+  }
+}
